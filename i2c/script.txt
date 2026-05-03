@@ -1,0 +1,3 @@
+iverilog tb_i2c.v i2c_master.v i2c_slave.v i2c.v 
+vvp a.out
+gtkwave  i2c_bidir.vcd

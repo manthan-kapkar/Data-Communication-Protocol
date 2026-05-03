@@ -1,0 +1,3 @@
+iverilog uart_TB.v uart.v baudrate.v receiver.v transmitter.v
+vvp a.out
+gtkwave uart.vcd 
